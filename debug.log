@@ -1,0 +1,9 @@
+2025-10-08 14:18:05,940 [INFO] Запуск теста: test_fetch_user | Браузер: unknown | Файл: test_api_user.py
+2025-10-08 14:18:05,943 [DEBUG] Starting new HTTPS connection (1): reqres.in:443
+2025-10-08 14:18:06,372 [DEBUG] https://reqres.in:443 "GET /api/users/2 HTTP/1.1" 200 None
+2025-10-08 14:32:54,076 [INFO] Запуск теста: test_fetch_user | Браузер: unknown | Файл: test_api_user.py
+2025-10-08 14:32:54,078 [DEBUG] Starting new HTTPS connection (1): reqres.in:443
+2025-10-08 14:32:54,467 [DEBUG] https://reqres.in:443 "GET /api/users/2 HTTP/1.1" 200 None
+2025-10-08 14:34:35,009 [INFO] Запуск теста: test_fetch_user | Браузер: unknown | Файл: test_api_user.py
+2025-10-08 14:34:35,011 [DEBUG] Starting new HTTPS connection (1): reqres.in:443
+2025-10-08 14:34:35,311 [DEBUG] https://reqres.in:443 "GET /api/users/2 HTTP/1.1" 200 None

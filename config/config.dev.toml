@@ -1,0 +1,5 @@
+[api]
+user_verification = "https://reqres.in/api/users/2"
+
+[logging]
+debug = true

@@ -22,6 +22,6 @@
 # brew: /bin/bash -c "#!/bin/bash
 
 # allure: brew install allure
-# allure serve /home/hama/Документы/PythonTests/playwright_project_1/reports
+# allure serve /home/hama/Документы/PythonTests/My_tests/reports
 # Если в vsCode при формировании отчета возникнет ошибка symbol lookup error: /snap/core20/current/lib/x86_64-linux-gnu/libpthread.so.0: undefined symbol: __libc_pthread_init, version GLIBC_PRIVATE
 # Используй это  unset GTK_PATH , в терминале введи и все 
