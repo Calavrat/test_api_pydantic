@@ -1,0 +1,6 @@
+requests
+tomli
+pytest
+playwright
+python-dotenv
+allure-pytest

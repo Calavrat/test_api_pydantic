@@ -1,0 +1,7 @@
+2025-10-07 11:02:18,639 [INFO] Запуск теста: test_api_call | Браузер: unknown | Файл: test_api_user.py
+2025-10-07 11:02:18,642 [DEBUG] Starting new HTTPS connection (1): reqres.in:443
+2025-10-07 11:02:18,970 [DEBUG] https://reqres.in:443 "GET /api/users/2 HTTP/1.1" 401 27
+2025-10-07 11:02:18,998 [ERROR] Тест 'tests/test_api_user.py::test_api_call' завершился с ошибкой:
+AssertionError: Ожидали 200, получили 401
+assert 401 == 200
+ +  where 401 = <Response [401]>.status_code
