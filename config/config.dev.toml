@@ -1,5 +1,9 @@
 [api]
-user_verification = "https://reqres.in/api/users/2"
+user_fetch = "https://jsonplaceholder.typicode.com/users/1"
+users= "https://jsonplaceholder.typicode.com/users"
+
+pet = "https://petstore.swagger.io/v2/pet"
 
 [logging]
 debug = true
+

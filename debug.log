@@ -1,9 +1,399 @@
-2025-10-08 14:18:05,940 [INFO] Запуск теста: test_fetch_user | Браузер: unknown | Файл: test_api_user.py
-2025-10-08 14:18:05,943 [DEBUG] Starting new HTTPS connection (1): reqres.in:443
-2025-10-08 14:18:06,372 [DEBUG] https://reqres.in:443 "GET /api/users/2 HTTP/1.1" 200 None
-2025-10-08 14:32:54,076 [INFO] Запуск теста: test_fetch_user | Браузер: unknown | Файл: test_api_user.py
-2025-10-08 14:32:54,078 [DEBUG] Starting new HTTPS connection (1): reqres.in:443
-2025-10-08 14:32:54,467 [DEBUG] https://reqres.in:443 "GET /api/users/2 HTTP/1.1" 200 None
-2025-10-08 14:34:35,009 [INFO] Запуск теста: test_fetch_user | Браузер: unknown | Файл: test_api_user.py
-2025-10-08 14:34:35,011 [DEBUG] Starting new HTTPS connection (1): reqres.in:443
-2025-10-08 14:34:35,311 [DEBUG] https://reqres.in:443 "GET /api/users/2 HTTP/1.1" 200 None
+2025-10-21 15:35:20,881 [INFO] Запуск теста: test_fetch_pet | Браузер: unknown | Файл: test_api_user.py
+2025-10-21 15:35:20,883 [DEBUG] Starting new HTTPS connection (1): petstore.swagger.io:443
+2025-10-21 15:35:21,954 [DEBUG] https://petstore.swagger.io:443 "POST /v2/pet HTTP/1.1" 500 None
+2025-10-21 15:35:21,998 [ERROR] Тест 'tests/test_api_user.py::test_fetch_pet' завершился с ошибкой:
+AssertionError: Не удалось создать питомца
+assert 500 in [200, 201]
+ +  where 500 = <Response [500]>.status_code
+2025-10-21 15:35:21,999 [INFO] Запуск теста: test_fetch_pet | Браузер: unknown | Файл: test_api_user.py
+2025-10-21 15:35:22,000 [DEBUG] Starting new HTTPS connection (1): petstore.swagger.io:443
+2025-10-21 15:35:22,831 [DEBUG] https://petstore.swagger.io:443 "POST /v2/pet HTTP/1.1" 500 None
+2025-10-21 15:35:22,852 [ERROR] Тест 'tests/test_api_user.py::test_fetch_pet' завершился с ошибкой:
+AssertionError: Не удалось создать питомца
+assert 500 in [200, 201]
+ +  where 500 = <Response [500]>.status_code
+2025-10-21 15:35:22,855 [INFO] Запуск теста: test_fetch_pet | Браузер: unknown | Файл: test_api_user.py
+2025-10-21 15:35:22,856 [DEBUG] Starting new HTTPS connection (1): petstore.swagger.io:443
+2025-10-21 15:35:23,652 [DEBUG] https://petstore.swagger.io:443 "POST /v2/pet HTTP/1.1" 500 None
+2025-10-21 15:35:23,660 [ERROR] Тест 'tests/test_api_user.py::test_fetch_pet' завершился с ошибкой:
+AssertionError: Не удалось создать питомца
+assert 500 in [200, 201]
+ +  where 500 = <Response [500]>.status_code
+2025-10-21 15:35:23,662 [INFO] Запуск теста: test_fetch_pet | Браузер: unknown | Файл: test_api_user.py
+2025-10-21 15:35:23,664 [DEBUG] Starting new HTTPS connection (1): petstore.swagger.io:443
+2025-10-21 15:35:24,676 [DEBUG] https://petstore.swagger.io:443 "POST /v2/pet HTTP/1.1" 500 None
+2025-10-21 15:35:24,693 [ERROR] Тест 'tests/test_api_user.py::test_fetch_pet' завершился с ошибкой:
+AssertionError: Не удалось создать питомца
+assert 500 in [200, 201]
+ +  where 500 = <Response [500]>.status_code
+2025-10-21 15:36:46,026 [INFO] Запуск теста: test_fetch_pet | Браузер: unknown | Файл: test_api_user.py
+2025-10-21 15:36:46,068 [ERROR] Тест 'tests/test_api_user.py::test_fetch_pet' завершился с ошибкой:
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2025-10-21 15:36:46,069 [INFO] Запуск теста: test_fetch_pet | Браузер: unknown | Файл: test_api_user.py
+2025-10-21 15:36:46,081 [ERROR] Тест 'tests/test_api_user.py::test_fetch_pet' завершился с ошибкой:
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2025-10-21 15:36:46,083 [INFO] Запуск теста: test_fetch_pet | Браузер: unknown | Файл: test_api_user.py
+2025-10-21 15:36:46,094 [ERROR] Тест 'tests/test_api_user.py::test_fetch_pet' завершился с ошибкой:
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2025-10-21 15:36:46,095 [INFO] Запуск теста: test_fetch_pet | Браузер: unknown | Файл: test_api_user.py
+2025-10-21 15:36:46,109 [ERROR] Тест 'tests/test_api_user.py::test_fetch_pet' завершился с ошибкой:
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+2025-10-21 15:50:32,278 [INFO] Запуск теста: test_fetch_pet | Браузер: unknown | Файл: test_api_user.py
+2025-10-21 15:50:32,308 [DEBUG] Starting new HTTPS connection (1): petstore.swagger.io:443
+2025-10-21 15:50:47,830 [ERROR] Тест 'tests/test_api_user.py::test_fetch_pet' завершился с ошибкой:
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='petstore.swagger.io', port=443): Max retries exceeded with url: /v2/pet (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x72ffb3f2fa10>: Failed to resolve 'petstore.swagger.io' ([Errno -3] Temporary failure in name resolution)"))
+2025-10-21 15:50:47,831 [INFO] Запуск теста: test_fetch_pet | Браузер: unknown | Файл: test_api_user.py
+2025-10-21 15:50:47,832 [DEBUG] Starting new HTTPS connection (1): petstore.swagger.io:443
+2025-10-21 15:51:00,041 [ERROR] Тест 'tests/test_api_user.py::test_fetch_pet' завершился с ошибкой:
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='petstore.swagger.io', port=443): Max retries exceeded with url: /v2/pet (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x72ffb3f8f750>: Failed to resolve 'petstore.swagger.io' ([Errno -3] Temporary failure in name resolution)"))
+2025-10-21 15:51:00,042 [INFO] Запуск теста: test_fetch_pet | Браузер: unknown | Файл: test_api_user.py
+2025-10-21 15:51:00,043 [DEBUG] Starting new HTTPS connection (1): petstore.swagger.io:443
+2025-10-21 15:51:12,365 [ERROR] Тест 'tests/test_api_user.py::test_fetch_pet' завершился с ошибкой:
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='petstore.swagger.io', port=443): Max retries exceeded with url: /v2/pet (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x72ffb3fe4410>: Failed to resolve 'petstore.swagger.io' ([Errno -3] Temporary failure in name resolution)"))
+2025-10-21 15:51:12,366 [INFO] Запуск теста: test_fetch_pet | Браузер: unknown | Файл: test_api_user.py
+2025-10-21 15:51:12,367 [DEBUG] Starting new HTTPS connection (1): petstore.swagger.io:443
+2025-10-21 15:51:24,620 [ERROR] Тест 'tests/test_api_user.py::test_fetch_pet' завершился с ошибкой:
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='petstore.swagger.io', port=443): Max retries exceeded with url: /v2/pet (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x72ffb3f8ead0>: Failed to resolve 'petstore.swagger.io' ([Errno -3] Temporary failure in name resolution)"))
+2025-10-23 22:08:14,583 [INFO] Запуск теста: test_fetch_pet | Браузер: unknown | Файл: test_api_user.py
+2025-10-23 22:08:14,585 [DEBUG] Starting new HTTPS connection (1): petstore.swagger.io:443
+2025-10-23 22:08:15,706 [DEBUG] https://petstore.swagger.io:443 "POST /v2/pet HTTP/1.1" 500 None
+2025-10-23 22:08:15,707 [ERROR] Не удалось создать питомца
+2025-10-23 22:08:15,751 [ERROR] Тест 'tests/test_api_user.py::test_fetch_pet' завершился с ошибкой:
+AssertionError: None
+assert 500 in [200, 201]
+ +  where 500 = <Response [500]>.status_code
+2025-10-23 22:08:15,752 [INFO] Запуск теста: test_fetch_pet | Браузер: unknown | Файл: test_api_user.py
+2025-10-23 22:08:15,753 [DEBUG] Starting new HTTPS connection (1): petstore.swagger.io:443
+2025-10-23 22:08:16,721 [DEBUG] https://petstore.swagger.io:443 "POST /v2/pet HTTP/1.1" 500 None
+2025-10-23 22:08:16,732 [ERROR] Не удалось создать питомца
+2025-10-23 22:08:16,738 [ERROR] Тест 'tests/test_api_user.py::test_fetch_pet' завершился с ошибкой:
+AssertionError: None
+assert 500 in [200, 201]
+ +  where 500 = <Response [500]>.status_code
+2025-10-23 22:08:16,741 [INFO] Запуск теста: test_fetch_pet | Браузер: unknown | Файл: test_api_user.py
+2025-10-23 22:08:16,743 [DEBUG] Starting new HTTPS connection (1): petstore.swagger.io:443
+2025-10-23 22:08:17,846 [DEBUG] https://petstore.swagger.io:443 "POST /v2/pet HTTP/1.1" 500 None
+2025-10-23 22:08:17,859 [ERROR] Не удалось создать питомца
+2025-10-23 22:08:17,866 [ERROR] Тест 'tests/test_api_user.py::test_fetch_pet' завершился с ошибкой:
+AssertionError: None
+assert 500 in [200, 201]
+ +  where 500 = <Response [500]>.status_code
+2025-10-23 22:08:17,868 [INFO] Запуск теста: test_fetch_pet | Браузер: unknown | Файл: test_api_user.py
+2025-10-23 22:08:17,870 [DEBUG] Starting new HTTPS connection (1): petstore.swagger.io:443
+2025-10-23 22:08:18,873 [DEBUG] https://petstore.swagger.io:443 "POST /v2/pet HTTP/1.1" 500 None
+2025-10-23 22:08:18,886 [ERROR] Не удалось создать питомца
+2025-10-23 22:08:18,892 [ERROR] Тест 'tests/test_api_user.py::test_fetch_pet' завершился с ошибкой:
+AssertionError: None
+assert 500 in [200, 201]
+ +  where 500 = <Response [500]>.status_code
+2025-10-23 22:09:32,360 [INFO] Запуск теста: test_fetch_pet | Браузер: unknown | Файл: test_api_user.py
+2025-10-23 22:09:32,362 [DEBUG] Starting new HTTPS connection (1): petstore.swagger.io:443
+2025-10-23 22:09:33,415 [DEBUG] https://petstore.swagger.io:443 "POST /v2/pet HTTP/1.1" 500 None
+2025-10-23 22:09:33,431 [ERROR] Не удалось создать питомца
+2025-10-23 22:09:33,492 [ERROR] Тест 'tests/test_api_user.py::test_fetch_pet' завершился с ошибкой:
+AssertionError: None
+assert 500 in [200, 201]
+ +  where 500 = <Response [500]>.status_code
+2025-10-23 22:09:33,494 [INFO] Запуск теста: test_fetch_pet | Браузер: unknown | Файл: test_api_user.py
+2025-10-23 22:09:33,496 [DEBUG] Starting new HTTPS connection (1): petstore.swagger.io:443
+2025-10-23 22:09:34,364 [DEBUG] https://petstore.swagger.io:443 "POST /v2/pet HTTP/1.1" 500 None
+2025-10-23 22:09:34,365 [ERROR] Не удалось создать питомца
+2025-10-23 22:09:34,371 [ERROR] Тест 'tests/test_api_user.py::test_fetch_pet' завершился с ошибкой:
+AssertionError: None
+assert 500 in [200, 201]
+ +  where 500 = <Response [500]>.status_code
+2025-10-23 22:09:34,373 [INFO] Запуск теста: test_fetch_pet | Браузер: unknown | Файл: test_api_user.py
+2025-10-23 22:09:34,375 [DEBUG] Starting new HTTPS connection (1): petstore.swagger.io:443
+2025-10-23 22:09:35,259 [DEBUG] https://petstore.swagger.io:443 "POST /v2/pet HTTP/1.1" 500 None
+2025-10-23 22:09:35,275 [ERROR] Не удалось создать питомца
+2025-10-23 22:09:35,281 [ERROR] Тест 'tests/test_api_user.py::test_fetch_pet' завершился с ошибкой:
+AssertionError: None
+assert 500 in [200, 201]
+ +  where 500 = <Response [500]>.status_code
+2025-10-23 22:09:35,283 [INFO] Запуск теста: test_fetch_pet | Браузер: unknown | Файл: test_api_user.py
+2025-10-23 22:09:35,285 [DEBUG] Starting new HTTPS connection (1): petstore.swagger.io:443
+2025-10-23 22:09:36,415 [DEBUG] https://petstore.swagger.io:443 "POST /v2/pet HTTP/1.1" 500 None
+2025-10-23 22:09:36,415 [ERROR] Не удалось создать питомца
+2025-10-23 22:09:36,419 [ERROR] Тест 'tests/test_api_user.py::test_fetch_pet' завершился с ошибкой:
+AssertionError: None
+assert 500 in [200, 201]
+ +  where 500 = <Response [500]>.status_code
+2025-10-23 22:10:24,763 [INFO] Запуск теста: test_fetch_pet | Браузер: unknown | Файл: test_api_user.py
+2025-10-23 22:10:24,765 [DEBUG] Starting new HTTPS connection (1): petstore.swagger.io:443
+2025-10-23 22:10:25,647 [DEBUG] https://petstore.swagger.io:443 "POST /v2/pet HTTP/1.1" 200 None
+2025-10-23 22:10:25,653 [INFO] Создан питомец с ID: 9223372036854775147
+2025-10-23 22:10:25,655 [DEBUG] Starting new HTTPS connection (1): petstore.swagger.io:443
+2025-10-23 22:10:26,663 [DEBUG] https://petstore.swagger.io:443 "GET /v2/pet/9223372036854775147 HTTP/1.1" 200 None
+2025-10-23 22:22:04,031 [INFO] Запуск теста: test_fetch_pet | Браузер: unknown | Файл: test_api_user.py
+2025-10-23 22:22:04,033 [DEBUG] Starting new HTTPS connection (1): petstore.swagger.io:443
+2025-10-23 22:22:05,099 [DEBUG] https://petstore.swagger.io:443 "POST /v2/pet HTTP/1.1" 200 None
+2025-10-23 22:22:05,114 [INFO] Создан питомец с ID: 9223372036854775147
+2025-10-23 22:22:05,115 [DEBUG] Starting new HTTPS connection (1): petstore.swagger.io:443
+2025-10-23 22:22:06,976 [DEBUG] https://petstore.swagger.io:443 "GET /v2/pet/9223372036854775147 HTTP/1.1" 200 None
+2025-10-23 22:22:06,979 [ERROR] В ответе отсутвует поле tags
+2025-10-23 22:22:07,037 [ERROR] Тест 'tests/test_api_user.py::test_fetch_pet' завершился с ошибкой:
+AssertionError: None
+assert 'tags' in Pet(id=9223372036854775147, category=Category(id=1, name='dogs'), name='Buddy', photoUrls=['string'], tags=[Tag(id=1, name='friendly')], status='available')
+2025-10-23 22:22:07,038 [INFO] Запуск теста: test_fetch_pet | Браузер: unknown | Файл: test_api_user.py
+2025-10-23 22:22:07,039 [DEBUG] Starting new HTTPS connection (1): petstore.swagger.io:443
+2025-10-23 22:22:07,894 [DEBUG] https://petstore.swagger.io:443 "POST /v2/pet HTTP/1.1" 200 None
+2025-10-23 22:22:07,911 [INFO] Создан питомец с ID: 9223372036854775147
+2025-10-23 22:22:07,912 [DEBUG] Starting new HTTPS connection (1): petstore.swagger.io:443
+2025-10-23 22:22:09,431 [DEBUG] https://petstore.swagger.io:443 "GET /v2/pet/9223372036854775147 HTTP/1.1" 200 None
+2025-10-23 22:22:09,449 [ERROR] В ответе отсутвует поле tags
+2025-10-23 22:22:09,456 [ERROR] Тест 'tests/test_api_user.py::test_fetch_pet' завершился с ошибкой:
+AssertionError: None
+assert 'tags' in Pet(id=9223372036854775147, category=Category(id=1, name='dogs'), name='Buddy', photoUrls=['string'], tags=[Tag(id=1, name='friendly')], status='available')
+2025-10-23 22:22:09,459 [INFO] Запуск теста: test_fetch_pet | Браузер: unknown | Файл: test_api_user.py
+2025-10-23 22:22:09,461 [DEBUG] Starting new HTTPS connection (1): petstore.swagger.io:443
+2025-10-23 22:22:10,353 [DEBUG] https://petstore.swagger.io:443 "POST /v2/pet HTTP/1.1" 200 None
+2025-10-23 22:22:10,366 [INFO] Создан питомец с ID: 9223372036854775147
+2025-10-23 22:22:10,368 [DEBUG] Starting new HTTPS connection (1): petstore.swagger.io:443
+2025-10-23 22:22:11,376 [DEBUG] https://petstore.swagger.io:443 "GET /v2/pet/9223372036854775147 HTTP/1.1" 200 None
+2025-10-23 22:22:11,392 [ERROR] В ответе отсутвует поле tags
+2025-10-23 22:22:11,399 [ERROR] Тест 'tests/test_api_user.py::test_fetch_pet' завершился с ошибкой:
+AssertionError: None
+assert 'tags' in Pet(id=9223372036854775147, category=Category(id=1, name='dogs'), name='Buddy', photoUrls=['string'], tags=[Tag(id=1, name='friendly')], status='available')
+2025-10-23 22:22:11,402 [INFO] Запуск теста: test_fetch_pet | Браузер: unknown | Файл: test_api_user.py
+2025-10-23 22:22:11,403 [DEBUG] Starting new HTTPS connection (1): petstore.swagger.io:443
+2025-10-23 22:22:12,503 [DEBUG] https://petstore.swagger.io:443 "POST /v2/pet HTTP/1.1" 200 None
+2025-10-23 22:22:12,503 [INFO] Создан питомец с ID: 9223372036854775147
+2025-10-23 22:22:12,504 [DEBUG] Starting new HTTPS connection (1): petstore.swagger.io:443
+2025-10-23 22:22:13,326 [DEBUG] https://petstore.swagger.io:443 "GET /v2/pet/9223372036854775147 HTTP/1.1" 200 None
+2025-10-23 22:22:13,336 [ERROR] В ответе отсутвует поле tags
+2025-10-23 22:22:13,339 [ERROR] Тест 'tests/test_api_user.py::test_fetch_pet' завершился с ошибкой:
+AssertionError: None
+assert 'tags' in Pet(id=9223372036854775147, category=Category(id=1, name='dogs'), name='Buddy', photoUrls=['string'], tags=[Tag(id=1, name='friendly')], status='available')
+2025-10-23 22:24:52,560 [INFO] Запуск теста: test_fetch_pet | Браузер: unknown | Файл: test_api_user.py
+2025-10-23 22:24:52,562 [DEBUG] Starting new HTTPS connection (1): petstore.swagger.io:443
+2025-10-23 22:24:53,480 [DEBUG] https://petstore.swagger.io:443 "POST /v2/pet HTTP/1.1" 500 None
+2025-10-23 22:24:53,490 [ERROR] Не удалось создать питомца
+2025-10-23 22:24:53,552 [ERROR] Тест 'tests/test_api_user.py::test_fetch_pet' завершился с ошибкой:
+AssertionError: None
+assert 500 in [200, 201]
+ +  where 500 = <Response [500]>.status_code
+2025-10-23 22:24:53,554 [INFO] Запуск теста: test_fetch_pet | Браузер: unknown | Файл: test_api_user.py
+2025-10-23 22:24:53,555 [DEBUG] Starting new HTTPS connection (1): petstore.swagger.io:443
+2025-10-23 22:24:54,397 [DEBUG] https://petstore.swagger.io:443 "POST /v2/pet HTTP/1.1" 500 None
+2025-10-23 22:24:54,410 [ERROR] Не удалось создать питомца
+2025-10-23 22:24:54,420 [ERROR] Тест 'tests/test_api_user.py::test_fetch_pet' завершился с ошибкой:
+AssertionError: None
+assert 500 in [200, 201]
+ +  where 500 = <Response [500]>.status_code
+2025-10-23 22:24:54,422 [INFO] Запуск теста: test_fetch_pet | Браузер: unknown | Файл: test_api_user.py
+2025-10-23 22:24:54,423 [DEBUG] Starting new HTTPS connection (1): petstore.swagger.io:443
+2025-10-23 22:24:55,217 [DEBUG] https://petstore.swagger.io:443 "POST /v2/pet HTTP/1.1" 500 None
+2025-10-23 22:24:55,231 [ERROR] Не удалось создать питомца
+2025-10-23 22:24:55,237 [ERROR] Тест 'tests/test_api_user.py::test_fetch_pet' завершился с ошибкой:
+AssertionError: None
+assert 500 in [200, 201]
+ +  where 500 = <Response [500]>.status_code
+2025-10-23 22:24:55,240 [INFO] Запуск теста: test_fetch_pet | Браузер: unknown | Файл: test_api_user.py
+2025-10-23 22:24:55,242 [DEBUG] Starting new HTTPS connection (1): petstore.swagger.io:443
+2025-10-23 22:24:58,392 [DEBUG] https://petstore.swagger.io:443 "POST /v2/pet HTTP/1.1" 500 None
+2025-10-23 22:24:58,406 [ERROR] Не удалось создать питомца
+2025-10-23 22:24:58,412 [ERROR] Тест 'tests/test_api_user.py::test_fetch_pet' завершился с ошибкой:
+AssertionError: None
+assert 500 in [200, 201]
+ +  where 500 = <Response [500]>.status_code
+2025-10-23 22:25:08,913 [INFO] Запуск теста: test_fetch_pet | Браузер: unknown | Файл: test_api_user.py
+2025-10-23 22:25:08,915 [DEBUG] Starting new HTTPS connection (1): petstore.swagger.io:443
+2025-10-23 22:25:09,758 [DEBUG] https://petstore.swagger.io:443 "POST /v2/pet HTTP/1.1" 200 None
+2025-10-23 22:25:09,770 [INFO] Создан питомец с ID: 9223124854775147
+2025-10-23 22:25:09,771 [DEBUG] Starting new HTTPS connection (1): petstore.swagger.io:443
+2025-10-23 22:25:10,781 [DEBUG] https://petstore.swagger.io:443 "GET /v2/pet/9223124854775147 HTTP/1.1" 404 None
+2025-10-23 22:25:10,862 [ERROR] Тест 'tests/test_api_user.py::test_fetch_pet' завершился с ошибкой:
+Failed: Ошибка валидации Pydantic: 6 validation errors for Pet
+id
+  Field required [type=missing, input_value={'code': 1, 'type': 'erro...ssage': 'Pet not found'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+category
+  Field required [type=missing, input_value={'code': 1, 'type': 'erro...ssage': 'Pet not found'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+name
+  Field required [type=missing, input_value={'code': 1, 'type': 'erro...ssage': 'Pet not found'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+photoUrls
+  Field required [type=missing, input_value={'code': 1, 'type': 'erro...ssage': 'Pet not found'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+tags
+  Field required [type=missing, input_value={'code': 1, 'type': 'erro...ssage': 'Pet not found'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+status
+  Field required [type=missing, input_value={'code': 1, 'type': 'erro...ssage': 'Pet not found'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+2025-10-23 22:25:10,863 [INFO] Запуск теста: test_fetch_pet | Браузер: unknown | Файл: test_api_user.py
+2025-10-23 22:25:10,864 [DEBUG] Starting new HTTPS connection (1): petstore.swagger.io:443
+2025-10-23 22:25:11,805 [DEBUG] https://petstore.swagger.io:443 "POST /v2/pet HTTP/1.1" 200 None
+2025-10-23 22:25:11,818 [INFO] Создан питомец с ID: 9223124854775147
+2025-10-23 22:25:11,819 [DEBUG] Starting new HTTPS connection (1): petstore.swagger.io:443
+2025-10-23 22:25:12,828 [DEBUG] https://petstore.swagger.io:443 "GET /v2/pet/9223124854775147 HTTP/1.1" 404 None
+2025-10-23 22:25:12,859 [ERROR] Тест 'tests/test_api_user.py::test_fetch_pet' завершился с ошибкой:
+Failed: Ошибка валидации Pydantic: 6 validation errors for Pet
+id
+  Field required [type=missing, input_value={'code': 1, 'type': 'erro...ssage': 'Pet not found'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+category
+  Field required [type=missing, input_value={'code': 1, 'type': 'erro...ssage': 'Pet not found'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+name
+  Field required [type=missing, input_value={'code': 1, 'type': 'erro...ssage': 'Pet not found'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+photoUrls
+  Field required [type=missing, input_value={'code': 1, 'type': 'erro...ssage': 'Pet not found'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+tags
+  Field required [type=missing, input_value={'code': 1, 'type': 'erro...ssage': 'Pet not found'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+status
+  Field required [type=missing, input_value={'code': 1, 'type': 'erro...ssage': 'Pet not found'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+2025-10-23 22:25:12,861 [INFO] Запуск теста: test_fetch_pet | Браузер: unknown | Файл: test_api_user.py
+2025-10-23 22:25:12,863 [DEBUG] Starting new HTTPS connection (1): petstore.swagger.io:443
+2025-10-23 22:25:13,755 [DEBUG] https://petstore.swagger.io:443 "POST /v2/pet HTTP/1.1" 200 None
+2025-10-23 22:25:13,766 [INFO] Создан питомец с ID: 9223124854775147
+2025-10-23 22:25:13,767 [DEBUG] Starting new HTTPS connection (1): petstore.swagger.io:443
+2025-10-23 22:25:14,570 [DEBUG] https://petstore.swagger.io:443 "GET /v2/pet/9223124854775147 HTTP/1.1" 404 None
+2025-10-23 22:25:14,593 [ERROR] Тест 'tests/test_api_user.py::test_fetch_pet' завершился с ошибкой:
+Failed: Ошибка валидации Pydantic: 6 validation errors for Pet
+id
+  Field required [type=missing, input_value={'code': 1, 'type': 'erro...ssage': 'Pet not found'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+category
+  Field required [type=missing, input_value={'code': 1, 'type': 'erro...ssage': 'Pet not found'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+name
+  Field required [type=missing, input_value={'code': 1, 'type': 'erro...ssage': 'Pet not found'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+photoUrls
+  Field required [type=missing, input_value={'code': 1, 'type': 'erro...ssage': 'Pet not found'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+tags
+  Field required [type=missing, input_value={'code': 1, 'type': 'erro...ssage': 'Pet not found'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+status
+  Field required [type=missing, input_value={'code': 1, 'type': 'erro...ssage': 'Pet not found'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+2025-10-23 22:25:14,594 [INFO] Запуск теста: test_fetch_pet | Браузер: unknown | Файл: test_api_user.py
+2025-10-23 22:25:14,595 [DEBUG] Starting new HTTPS connection (1): petstore.swagger.io:443
+2025-10-23 22:25:15,568 [DEBUG] https://petstore.swagger.io:443 "POST /v2/pet HTTP/1.1" 200 None
+2025-10-23 22:25:15,583 [INFO] Создан питомец с ID: 9223124854775147
+2025-10-23 22:25:15,584 [DEBUG] Starting new HTTPS connection (1): petstore.swagger.io:443
+2025-10-23 22:25:16,516 [DEBUG] https://petstore.swagger.io:443 "GET /v2/pet/9223124854775147 HTTP/1.1" 404 None
+2025-10-23 22:25:16,546 [ERROR] Тест 'tests/test_api_user.py::test_fetch_pet' завершился с ошибкой:
+Failed: Ошибка валидации Pydantic: 6 validation errors for Pet
+id
+  Field required [type=missing, input_value={'code': 1, 'type': 'erro...ssage': 'Pet not found'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+category
+  Field required [type=missing, input_value={'code': 1, 'type': 'erro...ssage': 'Pet not found'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+name
+  Field required [type=missing, input_value={'code': 1, 'type': 'erro...ssage': 'Pet not found'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+photoUrls
+  Field required [type=missing, input_value={'code': 1, 'type': 'erro...ssage': 'Pet not found'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+tags
+  Field required [type=missing, input_value={'code': 1, 'type': 'erro...ssage': 'Pet not found'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+status
+  Field required [type=missing, input_value={'code': 1, 'type': 'erro...ssage': 'Pet not found'}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.11/v/missing
+2025-10-23 22:30:17,259 [INFO] Запуск теста: test_fetch_pet | Браузер: unknown | Файл: test_api_user.py
+2025-10-23 22:30:17,262 [DEBUG] Starting new HTTPS connection (1): petstore.swagger.io:443
+2025-10-23 22:30:18,217 [DEBUG] https://petstore.swagger.io:443 "POST /v2/pet HTTP/1.1" 200 None
+2025-10-23 22:30:18,225 [INFO] Создан питомец с ID: 9223124854775147
+2025-10-23 22:30:18,227 [DEBUG] Starting new HTTPS connection (1): petstore.swagger.io:443
+2025-10-23 22:30:19,008 [DEBUG] https://petstore.swagger.io:443 "GET /v2/pet/9223124854775147 HTTP/1.1" 200 None
+2025-10-23 22:30:19,024 [INFO] {'id': 9223124854775147, 'category': {'id': 1, 'name': 'dogs'}, 'name': 'Buddy', 'photoUrls': ['string'], 'tags': [{'id': 1, 'name': 'friendly'}], 'status': 'available'}
+2025-10-23 22:30:19,025 [ERROR] В ответе отсутвует поле tags
+2025-10-23 22:30:19,056 [ERROR] Тест 'tests/test_api_user.py::test_fetch_pet' завершился с ошибкой:
+AssertionError: None
+assert 'tags' in Pet(id=9223124854775147, category=Category(id=1, name='dogs'), name='Buddy', photoUrls=['string'], tags=[Tag(id=1, name='friendly')], status='available')
+2025-10-23 22:30:19,057 [INFO] Запуск теста: test_fetch_pet | Браузер: unknown | Файл: test_api_user.py
+2025-10-23 22:30:19,058 [DEBUG] Starting new HTTPS connection (1): petstore.swagger.io:443
+2025-10-23 22:30:19,932 [DEBUG] https://petstore.swagger.io:443 "POST /v2/pet HTTP/1.1" 200 None
+2025-10-23 22:30:19,946 [INFO] Создан питомец с ID: 9223124854775147
+2025-10-23 22:30:19,947 [DEBUG] Starting new HTTPS connection (1): petstore.swagger.io:443
+2025-10-23 22:30:20,955 [DEBUG] https://petstore.swagger.io:443 "GET /v2/pet/9223124854775147 HTTP/1.1" 200 None
+2025-10-23 22:30:20,968 [INFO] {'id': 9223124854775147, 'category': {'id': 1, 'name': 'dogs'}, 'name': 'Buddy', 'photoUrls': ['string'], 'tags': [{'id': 1, 'name': 'friendly'}], 'status': 'available'}
+2025-10-23 22:30:20,969 [ERROR] В ответе отсутвует поле tags
+2025-10-23 22:30:20,976 [ERROR] Тест 'tests/test_api_user.py::test_fetch_pet' завершился с ошибкой:
+AssertionError: None
+assert 'tags' in Pet(id=9223124854775147, category=Category(id=1, name='dogs'), name='Buddy', photoUrls=['string'], tags=[Tag(id=1, name='friendly')], status='available')
+2025-10-23 22:30:20,979 [INFO] Запуск теста: test_fetch_pet | Браузер: unknown | Файл: test_api_user.py
+2025-10-23 22:30:20,980 [DEBUG] Starting new HTTPS connection (1): petstore.swagger.io:443
+2025-10-23 22:30:21,882 [DEBUG] https://petstore.swagger.io:443 "POST /v2/pet HTTP/1.1" 200 None
+2025-10-23 22:30:21,888 [INFO] Создан питомец с ID: 9223124854775147
+2025-10-23 22:30:21,889 [DEBUG] Starting new HTTPS connection (1): petstore.swagger.io:443
+2025-10-23 22:30:22,898 [DEBUG] https://petstore.swagger.io:443 "GET /v2/pet/9223124854775147 HTTP/1.1" 200 None
+2025-10-23 22:30:22,900 [INFO] {'id': 9223124854775147, 'category': {'id': 1, 'name': 'dogs'}, 'name': 'Buddy', 'photoUrls': ['string'], 'tags': [{'id': 1, 'name': 'friendly'}], 'status': 'available'}
+2025-10-23 22:30:22,900 [ERROR] В ответе отсутвует поле tags
+2025-10-23 22:30:22,903 [ERROR] Тест 'tests/test_api_user.py::test_fetch_pet' завершился с ошибкой:
+AssertionError: None
+assert 'tags' in Pet(id=9223124854775147, category=Category(id=1, name='dogs'), name='Buddy', photoUrls=['string'], tags=[Tag(id=1, name='friendly')], status='available')
+2025-10-23 22:30:22,904 [INFO] Запуск теста: test_fetch_pet | Браузер: unknown | Файл: test_api_user.py
+2025-10-23 22:30:22,905 [DEBUG] Starting new HTTPS connection (1): petstore.swagger.io:443
+2025-10-23 22:30:23,923 [DEBUG] https://petstore.swagger.io:443 "POST /v2/pet HTTP/1.1" 200 None
+2025-10-23 22:30:23,934 [INFO] Создан питомец с ID: 9223124854775147
+2025-10-23 22:30:23,936 [DEBUG] Starting new HTTPS connection (1): petstore.swagger.io:443
+2025-10-23 22:30:24,945 [DEBUG] https://petstore.swagger.io:443 "GET /v2/pet/9223124854775147 HTTP/1.1" 200 None
+2025-10-23 22:30:24,961 [INFO] {'id': 9223124854775147, 'category': {'id': 1, 'name': 'dogs'}, 'name': 'Buddy', 'photoUrls': ['string'], 'tags': [{'id': 1, 'name': 'friendly'}], 'status': 'available'}
+2025-10-23 22:30:24,961 [ERROR] В ответе отсутвует поле tags
+2025-10-23 22:30:24,966 [ERROR] Тест 'tests/test_api_user.py::test_fetch_pet' завершился с ошибкой:
+AssertionError: None
+assert 'tags' in Pet(id=9223124854775147, category=Category(id=1, name='dogs'), name='Buddy', photoUrls=['string'], tags=[Tag(id=1, name='friendly')], status='available')
+2025-10-23 22:33:14,517 [INFO] Запуск теста: test_fetch_pet | Браузер: unknown | Файл: test_api_user.py
+2025-10-23 22:33:14,519 [DEBUG] Starting new HTTPS connection (1): petstore.swagger.io:443
+2025-10-23 22:33:15,553 [DEBUG] https://petstore.swagger.io:443 "POST /v2/pet HTTP/1.1" 200 None
+2025-10-23 22:33:15,559 [INFO] Создан питомец с ID: 9223124854775147
+2025-10-23 22:33:15,561 [DEBUG] Starting new HTTPS connection (1): petstore.swagger.io:443
+2025-10-23 22:33:17,797 [DEBUG] https://petstore.swagger.io:443 "GET /v2/pet/9223124854775147 HTTP/1.1" 200 None
+2025-10-23 22:33:17,813 [INFO] {'id': 9223124854775147, 'category': {'id': 1, 'name': 'dogs'}, 'name': 'Buddy', 'photoUrls': ['https://petphoto'], 'tags': [{'id': 1, 'name': 'friendly'}], 'status': 'available'}
+2025-10-23 22:33:17,814 [ERROR] В ответе отсутвует поле tags
+2025-10-23 22:33:17,876 [ERROR] Тест 'tests/test_api_user.py::test_fetch_pet' завершился с ошибкой:
+AssertionError: None
+assert 'tags' in Pet(id=9223124854775147, category=Category(id=1, name='dogs'), name='Buddy', photoUrls=['https://petphoto'], tags=[Tag(id=1, name='friendly')], status='available')
+2025-10-23 22:33:17,877 [INFO] Запуск теста: test_fetch_pet | Браузер: unknown | Файл: test_api_user.py
+2025-10-23 22:33:17,878 [DEBUG] Starting new HTTPS connection (1): petstore.swagger.io:443
+2025-10-23 22:33:18,753 [DEBUG] https://petstore.swagger.io:443 "POST /v2/pet HTTP/1.1" 200 None
+2025-10-23 22:33:18,767 [INFO] Создан питомец с ID: 9223124854775147
+2025-10-23 22:33:18,768 [DEBUG] Starting new HTTPS connection (1): petstore.swagger.io:443
+2025-10-23 22:33:19,643 [DEBUG] https://petstore.swagger.io:443 "GET /v2/pet/9223124854775147 HTTP/1.1" 200 None
+2025-10-23 22:33:19,659 [INFO] {'id': 9223124854775147, 'category': {'id': 1, 'name': 'dogs'}, 'name': 'Buddy', 'photoUrls': ['https://petphoto'], 'tags': [{'id': 1, 'name': 'friendly'}], 'status': 'available'}
+2025-10-23 22:33:19,659 [ERROR] В ответе отсутвует поле tags
+2025-10-23 22:33:19,667 [ERROR] Тест 'tests/test_api_user.py::test_fetch_pet' завершился с ошибкой:
+AssertionError: None
+assert 'tags' in Pet(id=9223124854775147, category=Category(id=1, name='dogs'), name='Buddy', photoUrls=['https://petphoto'], tags=[Tag(id=1, name='friendly')], status='available')
+2025-10-23 22:33:19,669 [INFO] Запуск теста: test_fetch_pet | Браузер: unknown | Файл: test_api_user.py
+2025-10-23 22:33:19,671 [DEBUG] Starting new HTTPS connection (1): petstore.swagger.io:443
+2025-10-23 22:33:20,566 [DEBUG] https://petstore.swagger.io:443 "POST /v2/pet HTTP/1.1" 200 None
+2025-10-23 22:33:20,575 [INFO] Создан питомец с ID: 9223124854775147
+2025-10-23 22:33:20,576 [DEBUG] Starting new HTTPS connection (1): petstore.swagger.io:443
+2025-10-23 22:33:21,564 [DEBUG] https://petstore.swagger.io:443 "GET /v2/pet/9223124854775147 HTTP/1.1" 200 None
+2025-10-23 22:33:21,580 [INFO] {'id': 9223124854775147, 'category': {'id': 1, 'name': 'dogs'}, 'name': 'Buddy', 'photoUrls': ['https://petphoto'], 'tags': [{'id': 1, 'name': 'friendly'}], 'status': 'available'}
+2025-10-23 22:33:21,580 [ERROR] В ответе отсутвует поле tags
+2025-10-23 22:33:21,588 [ERROR] Тест 'tests/test_api_user.py::test_fetch_pet' завершился с ошибкой:
+AssertionError: None
+assert 'tags' in Pet(id=9223124854775147, category=Category(id=1, name='dogs'), name='Buddy', photoUrls=['https://petphoto'], tags=[Tag(id=1, name='friendly')], status='available')
+2025-10-23 22:33:21,591 [INFO] Запуск теста: test_fetch_pet | Браузер: unknown | Файл: test_api_user.py
+2025-10-23 22:33:21,593 [DEBUG] Starting new HTTPS connection (1): petstore.swagger.io:443
+2025-10-23 22:33:22,422 [DEBUG] https://petstore.swagger.io:443 "POST /v2/pet HTTP/1.1" 200 None
+2025-10-23 22:33:22,423 [INFO] Создан питомец с ID: 9223124854775147
+2025-10-23 22:33:22,424 [DEBUG] Starting new HTTPS connection (1): petstore.swagger.io:443
+2025-10-23 22:33:23,277 [DEBUG] https://petstore.swagger.io:443 "GET /v2/pet/9223124854775147 HTTP/1.1" 200 None
+2025-10-23 22:33:23,281 [INFO] {'id': 9223124854775147, 'category': {'id': 1, 'name': 'dogs'}, 'name': 'Buddy', 'photoUrls': ['https://petphoto'], 'tags': [{'id': 1, 'name': 'friendly'}], 'status': 'available'}
+2025-10-23 22:33:23,281 [ERROR] В ответе отсутвует поле tags
+2025-10-23 22:33:23,289 [ERROR] Тест 'tests/test_api_user.py::test_fetch_pet' завершился с ошибкой:
+AssertionError: None
+assert 'tags' in Pet(id=9223124854775147, category=Category(id=1, name='dogs'), name='Buddy', photoUrls=['https://petphoto'], tags=[Tag(id=1, name='friendly')], status='available')
+2025-10-23 22:35:31,113 [INFO] Запуск теста: test_fetch_pet | Браузер: unknown | Файл: test_api_user.py
+2025-10-23 22:35:31,115 [DEBUG] Starting new HTTPS connection (1): petstore.swagger.io:443
+2025-10-23 22:35:32,149 [DEBUG] https://petstore.swagger.io:443 "POST /v2/pet HTTP/1.1" 200 None
+2025-10-23 22:35:32,164 [INFO] Создан питомец с ID: 9223124854775147
+2025-10-23 22:35:32,166 [DEBUG] Starting new HTTPS connection (1): petstore.swagger.io:443
+2025-10-23 22:35:33,171 [DEBUG] https://petstore.swagger.io:443 "GET /v2/pet/9223124854775147 HTTP/1.1" 200 None
+2025-10-23 22:35:33,195 [INFO] {'id': 9223124854775147, 'category': {'id': 1, 'name': 'dogs'}, 'name': 'Buddy', 'photoUrls': ['https://petphoto'], 'tags': [{'id': 1, 'name': 'friendly'}], 'status': 'available'}
+2025-10-23 22:35:33,196 [DEBUG] Starting new HTTPS connection (1): petstore.swagger.io:443
+2025-10-23 22:35:34,092 [DEBUG] https://petstore.swagger.io:443 "DELETE /v2/pet/9223124854775147 HTTP/1.1" 200 None

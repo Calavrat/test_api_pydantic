@@ -5,6 +5,18 @@ import pytest
 import logging
 from config.config_loader import config
 
+
+@pytest.fixture(scope="session")
+def browser_context_args(browser_context_args):
+    return {
+
+        "viewport": {
+            "width": 1920,
+            "height": 1080,
+        }
+    }
+
+
 # Настройка логирования
 if config.get("logging", "debug"):
     logging.basicConfig(
@@ -23,15 +35,6 @@ def log_test_start(request):
     file_name = os.path.basename(file_path)  # Только имя файла
     logging.info(f"Запуск теста: {test_name} | Браузер: {browser_name} | Файл: {file_name}")
 
-@pytest.fixture(scope="session")  
-def browser_context_args(browser_context_args):
-    return {
-      
-        "viewport": {
-            "width": 1920,
-            "height": 1080,
-        }
-    }
 
 # Хук для логирования ошибок после выполнения каждого теста
 @pytest.hookimpl(tryfirst=True, hookwrapper=True)
